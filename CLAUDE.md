@@ -68,7 +68,7 @@ change it with them.
 
 ## MCP servers
 
-`.mcp.json` is tracked and declares two servers:
+`.mcp.json` is tracked and declares one server:
 
 - `supabase`, Route 1 in Claude Code. Its URL takes the project ref from
   `SUPABASE_MCP_PROJECT_REF`, named apart from `SUPABASE_PROJECT_REF`
@@ -77,9 +77,6 @@ change it with them.
   asks before `execute_sql` and `query_logs`, the tools that return row
   and log content. Changing its URL or its rules means updating
   `docs/mcp-connector.md`, which tells installers to copy both.
-- `github-mcp`, this repo's own tooling, not part of the kit. It sends
-  `GITHUB_PAT_PERSONAL` as its bearer token, and `.claude/settings.json`
-  allows its three read-only tools unprompted.
 
 ## Handoff briefs
 

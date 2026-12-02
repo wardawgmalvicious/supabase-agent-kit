@@ -38,7 +38,7 @@ one's project.
 To use it in your own repo:
 
 1. Copy the `supabase` entry from this repo's `.mcp.json` into a `.mcp.json` at your repo's
-   root. Leave out the `github-mcp` entry beside it, which is this repo's own.
+   root.
 2. Copy the two `ask` rules from this repo's `.claude/settings.json` into yours. They make
    Claude ask you before every SQL query and log query, even in auto mode.
 3. Set `SUPABASE_MCP_PROJECT_REF` to your project ref, as [below](#set-the-project-ref).
